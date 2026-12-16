@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aquinolara.github.io/laraaquino/sitemap.xml
